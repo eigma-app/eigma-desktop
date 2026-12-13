@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  <img src="https://eigma.app/hero-globe-poster.png" alt="Eigma's home screen: a galaxy of wiki pages as stars in gray, silver and gold" width="860">
+  <img src="assets/eigma-hero-1280.gif" alt="Notes, PDFs, Office files and web pages come together in Eigma, the AI Agent answers about a slide, and what you learn becomes a galaxy of wiki pages" width="860">
 </p>
 
 ## Why Eigma
