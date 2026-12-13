@@ -1,87 +1,112 @@
 <p align="center">
-  <img src="https://eigma.app/eigma-icon-512.png" width="96" alt="Eigma icon">
+  <a href="https://eigma.app"><img src="https://eigma.app/favicon.svg" width="88" alt="Eigma logo"></a>
 </p>
 
 <h1 align="center">Eigma for desktop</h1>
 
 <p align="center">
-  Read, ask your AI Agent and take notes in one window.<br>
-  What you learn goes into a personal wiki that quizzes you before you forget it.
+  <b>The official repository of the Eigma desktop app.</b><br>
+  Read and edit almost any document with your own AI Agent, in one free desktop app.<br>
+  Turn what you learn into a knowledge graph you actually remember, then put it to work.
 </p>
 
 <p align="center">
-  <a href="https://apps.microsoft.com/detail/9NKV2P2G61MM">Get it from the Microsoft Store</a> ·
-  <a href="https://eigma.app">eigma.app</a> ·
+  <a href="https://eigma.app/connect#apps"><img src="https://img.shields.io/badge/Download-eigma.app-4f46e5?style=for-the-badge" alt="Download from eigma.app"></a>
+</p>
+
+<p align="center">
+  <a href="https://eigma.app/connect#apps"><img src="https://img.shields.io/badge/Windows-10%2B-0078D4?logo=windows&logoColor=white" alt="Windows 10+"></a>
+  <a href="https://eigma.app/connect#apps"><img src="https://img.shields.io/badge/macOS-Apple%20silicon-000000?logo=apple&logoColor=white" alt="macOS, Apple silicon"></a>
+  <a href="https://eigma.app/connect#apps"><img src="https://img.shields.io/badge/Linux-Ubuntu%2024.04%2B-E95420?logo=ubuntu&logoColor=white" alt="Linux, Ubuntu 24.04+"></a>
+  <a href="https://eigma.app/connect#apps"><img src="https://img.shields.io/badge/Android-7%2B-34A853?logo=android&logoColor=white" alt="Android 7+"></a>
+  <a href="https://eigma.app/connect#apps"><img src="https://img.shields.io/badge/iOS-17%2B-000000?logo=apple&logoColor=white" alt="iOS 17+"></a>
+</p>
+
+<p align="center">
+  <a href="https://eigma.app">Website</a> ·
+  <a href="https://eigma.app/connect#apps">Download</a> ·
+  <a href="https://my.eigma.app">Web app</a> ·
+  <a href="https://eigma.app/docs">Docs</a> ·
   <a href="https://github.com/eigma-app/eigma-desktop/issues">Report a bug</a>
 </p>
 
-![Eigma's home screen: a galaxy of wiki pages as stars in gray, silver and gold](assets/galaxy.webp)
+<p align="center">
+  <img src="https://eigma.app/hero-globe-poster.png" alt="Eigma's home screen: a galaxy of wiki pages as stars in gray, silver and gold" width="860">
+</p>
 
-Your wiki is a slowly turning galaxy. Every page is a star: gray when captured, silver once read, gold once you answer its quiz from memory. Pages dim as you are about to forget them, so one look shows you where to go next.
+## Why Eigma
 
-This repository holds the README, screenshots and issue tracker for the Eigma desktop app.
-The app is free. Its source code is not published here.
+In the AI era, two questions matter:
+
+- How do we use AI to actually learn and master knowledge, not just get answers?
+- How do we use that knowledge to let AI help us work better?
+
+Eigma is our answer:
+
+- **One app for almost every document.** Readers and editors for notes, PDFs, Word, Excel, PowerPoint, HTML, code files and more, in one free desktop app of under 50 MB.
+- **Bring your own AI Agent.** Eigma has an interface for AI Agents, so the agent you already use can work on whatever you are reading or editing.
+- **Learn it, then keep it.** At any time, turn what you learned from your chats into a knowledge graph. Spaced repetition helps you really remember it.
+- **Put it to work.** Your knowledge then helps with real work: making slides, writing docs, reading papers and more.
 
 ## Your AI Agent, built in
 
-Connect the coding agent you already use and it works inside Eigma:
+Connect the AI Agent you already use: **Claude Code**, **Codex**, **OpenCode** or **DeepSeek Harness**. Eigma does not include a model and does not charge for one. The agent runs on your own account.
 
-- **Claude Code**
-- **Codex**
-- **OpenCode**
-- **DeepSeek Harness**
+**Take notes with your AI Agent.** Open a paper beside your notes and ask the agent to work on them together with you: rewrite a section from the paper, add a formula, draw a diagram, build a comparison table.
 
-The agent sees the document you have open. Eigma gives it tools to open your files and wiki pages, draw diagrams, and file what you learned into your wiki. You approve every change before it lands.
+**Edit any document with it.** The agent can also edit slide decks and other files. Its changes are marked where they land, and you accept or reject each one.
 
-Eigma does not include a model and does not charge for one. The agent runs on your own account: Claude Code needs a paid Claude plan or an API key, and Codex works on ChatGPT Free with a small allowance.
+## Read and edit almost any document
 
-![Choosing which AI Agent to connect: Codex, Claude Code, OpenCode or DeepSeek Harness](assets/agents.webp)
+Notes, PDF, Word, Excel, PowerPoint, CSV, HTML, web pages, code, images, video and audio all open in Eigma, side by side. Edit notes, Office files and HTML in place, and select a passage in any of them to ask your AI Agent about it. Notes support tables, formulas, Mermaid diagrams, `[[links]]` and Excalidraw drawings.
 
-## Read anything
+## A knowledge graph you actually remember
 
-PDF, Word, Excel, CSV, web pages, code, images, video and audio open beside your notes. Select a passage in any of them and ask your AI Agent about it.
+Turn what you learned into wiki pages in one click. New material finds the chapter where it belongs, and the pages you already have keep growing instead of being replaced. Every page carries a few short quizzes that come back right before you would forget. Reading takes a page to silver; recalling it takes it to gold.
 
-- PDF: outline, highlights and notes, resumes where you left off
-- Web pages open in tabs inside the app and can be saved to your workspace
-- Video and audio play from disk, with a clickable transcript when a subtitle file sits beside them
+## Also in ChatGPT and Claude
 
-![A Word document with a passage selected, and the AI Agent's answer about it beside it](assets/ask.webp)
+- **ChatGPT:** install the [Eigma plugin for ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6aa2cbe43cf481918d7e898329bf2dd6), then say "organize this into Eigma" in any conversation.
+- **Claude:** add Eigma as a [connector in Claude](https://eigma.app/docs/connect), then ask the same way.
 
-## Notes and drawings
+The lasting knowledge from the conversation becomes wiki pages in your inbox, ready for you to accept.
 
-A Markdown editor with tables, formulas (KaTeX), Mermaid diagrams and `[[links]]` between notes and files. Excalidraw drawings live in the same workspace, and the agent can draw them for you.
+## Download
 
-![A PDF beside notes with a formula, a diagram and a table, and an AI Agent conversation below](assets/workbench.webp)
+<table align="center">
+  <tr>
+    <td align="center" width="140"><a href="https://apps.microsoft.com/detail/9NKV2P2G61MM"><img src="https://api.iconify.design/logos/microsoft-windows-icon.svg?height=44" height="44" alt=""><br><b>Windows</b></a><br><sub>Microsoft Store</sub></td>
+    <td align="center" width="140"><a href="https://eigma.app/connect#apps"><img src="https://api.iconify.design/logos/apple.svg?height=44" height="44" alt=""><br><b>macOS</b></a><br><sub>Apple silicon</sub></td>
+    <td align="center" width="140"><a href="https://eigma.app/connect#apps"><img src="https://api.iconify.design/logos/linux-tux.svg?height=44" height="44" alt=""><br><b>Linux</b></a><br><sub>Ubuntu 24.04+</sub></td>
+    <td align="center" width="140"><a href="https://play.google.com/store/apps/details?id=com.eigma.app"><img src="https://api.iconify.design/logos/android-icon.svg?height=44" height="44" alt=""><br><b>Android</b></a><br><sub>Google Play</sub></td>
+    <td align="center" width="140"><a href="https://apps.apple.com/app/id6846114026"><img src="https://api.iconify.design/logos/apple.svg?height=44" height="44" alt=""><br><b>iOS</b></a><br><sub>App Store</sub></td>
+    <td align="center" width="140"><a href="https://my.eigma.app"><img src="https://api.iconify.design/logos/chrome.svg?height=44" height="44" alt=""><br><b>Web</b></a><br><sub>Any browser</sub></td>
+  </tr>
+</table>
 
-## A wiki you actually remember
-
-Each wiki page covers one topic. New material goes to the chapter where it belongs, and updates are added to the pages you already have instead of replacing them. Every page carries a few short quizzes that come back right before you are likely to forget.
-
-![A wiki page with an animated figure of gradient descent and its formulas](assets/page.webp)
-
-## Recall it before it fades
-
-Reading takes a page to silver; recalling it takes it to gold. Each day the Internalize screen gives you a short round of quizzes that are due, and shows what you took in this week and whether your memory is keeping up.
-
-![The Internalize screen: today's quiz round, new knowledge, this week's progress and a chart of internalized pages over time](assets/internalize.webp)
-
-## Also works with ChatGPT and Claude
-
-Connect ChatGPT or Claude, then say "organize this into Eigma" in any conversation. The lasting knowledge becomes wiki pages in your inbox, ready for you to accept. Setup: [eigma.app/connect](https://eigma.app/connect)
+<p align="center">Every version and the system requirements are on the official download page: <b><a href="https://eigma.app/connect#apps">eigma.app/connect</a></b></p>
 
 ## Your data
 
 - Works without an account. Then everything stays on this computer.
-- Sign in with Google, GitHub or an Eigma account for a free cloud backup and sync with the [web app](https://my.eigma.app) and the [Android app](https://play.google.com/store/apps/details?id=com.eigma.app).
+- Sign in with Google, GitHub or an Eigma account to back up your wiki for free and sync it with your other devices.
 - No ads, no tracking, and no model is ever trained on your knowledge.
 
-## Requirements
+## About this repository
 
-- Windows 10 (version 2004 or later) or Windows 11
-- For the AI Agent: one of the agents above, installed and signed in
-
-macOS and Linux versions are planned.
+This is the official GitHub home of the Eigma desktop app, run by the team behind [eigma.app](https://eigma.app). It holds the README and the issue tracker. The app is free. Its source code is not published here.
 
 ## Feedback
 
 Found a bug or missing a feature? [Open an issue](https://github.com/eigma-app/eigma-desktop/issues). Please describe what you did, what you expected, and what happened instead. A screenshot helps.
+
+## Contact
+
+<p>
+  <a href="https://discord.gg/aRp5eWdwxb"><img src="https://img.shields.io/badge/Discord-Join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://x.com/eigma_app"><img src="https://img.shields.io/badge/X-@eigma__app-000000?style=for-the-badge&logo=x&logoColor=white" alt="X: @eigma_app"></a>
+  <a href="https://www.linkedin.com/in/yawang2026"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
+
+- **Website:** [eigma.app](https://eigma.app)
+- **Contact email:** [support@eigma.app](mailto:support@eigma.app)
